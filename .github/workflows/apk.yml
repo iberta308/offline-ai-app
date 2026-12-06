@@ -14,7 +14,7 @@ jobs:
           gradle-version: 8.7
       - name: Proje dosyalarini olustur
         run: |
-          mkdir -p app/src/main/java/com/example/offlineai
+          mkdir -p app/src/main/java/com/mple/offlineai
           cat > settings.gradle <<'EOF'
           pluginManagement {
               repositories { google(); mavenCentral(); gradlePluginPortal() }
